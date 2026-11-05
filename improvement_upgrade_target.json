@@ -530,14 +530,24 @@
     "consume_improvement_max": 9
   },
   {
-    "id": "63|266|all",
+    "id": "63|266|kind1",
     "equipment_id": 63,
     "upgrade_id": 266,
-    "route_kind": null,
+    "route_kind": "kind1",
     "consume_development_min": 4,
     "consume_development_max": 8,
     "consume_improvement_min": 4,
     "consume_improvement_max": 7
+  },
+  {
+    "id": "63|296|kind2",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "route_kind": "kind2",
+    "consume_development_min": 55,
+    "consume_development_max": 75,
+    "consume_improvement_min": 11,
+    "consume_improvement_max": 15
   },
   {
     "id": "64|559|all",

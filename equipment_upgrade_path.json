@@ -43,6 +43,17 @@
     "step_count": 3
   },
   {
+    "id": "2|296|2>63>296",
+    "from_equipment_id": 2,
+    "to_equipment_id": 296,
+    "equipment_path": [
+      2,
+      63,
+      296
+    ],
+    "step_count": 2
+  },
+  {
     "id": "2|470|2>63>266>470",
     "from_equipment_id": 2,
     "to_equipment_id": 470,
@@ -1162,6 +1173,16 @@
       267
     ],
     "step_count": 2
+  },
+  {
+    "id": "63|296|63>296",
+    "from_equipment_id": 63,
+    "to_equipment_id": 296,
+    "equipment_path": [
+      63,
+      296
+    ],
+    "step_count": 1
   },
   {
     "id": "63|470|63>266>470",

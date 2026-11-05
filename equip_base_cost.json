@@ -1855,6 +1855,13 @@
     "consume_bauxite": 490
   },
   {
+    "id": 373,
+    "consume_fuel": 340,
+    "consume_ammo": 440,
+    "consume_steel": 0,
+    "consume_bauxite": 490
+  },
+  {
     "id": 379,
     "consume_fuel": 10,
     "consume_ammo": 30,
@@ -2602,6 +2609,13 @@
     "consume_ammo": 40,
     "consume_steel": 30,
     "consume_bauxite": 20
+  },
+  {
+    "id": 584,
+    "consume_fuel": 20,
+    "consume_ammo": 60,
+    "consume_steel": 120,
+    "consume_bauxite": 60
   },
   {
     "id": 585,

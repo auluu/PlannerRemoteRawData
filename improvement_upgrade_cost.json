@@ -648,6 +648,30 @@
     "count": 3
   },
   {
+    "id": "63|296|material|kousyo-sigen",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 8
+  },
+  {
+    "id": "63|296|material|new_model_material",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 4
+  },
+  {
+    "id": "63|296|equipment|3",
+    "equipment_id": 63,
+    "upgrade_id": 296,
+    "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 8
+  },
+  {
     "id": "64|559|material|kaigai-skill",
     "equipment_id": 64,
     "upgrade_id": 559,

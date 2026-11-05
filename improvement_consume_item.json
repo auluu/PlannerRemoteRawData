@@ -2952,6 +2952,33 @@
     "star_to": null
   },
   {
+    "id": "296_1|material|new_gun_material|7|7",
+    "step_id": "296_1",
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1,
+    "star_from": 7,
+    "star_to": 7
+  },
+  {
+    "id": "296_1|material|new_model_material|8|8",
+    "step_id": "296_1",
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1,
+    "star_from": 8,
+    "star_to": 8
+  },
+  {
+    "id": "296_1|material|kousyo-sigen|9|9",
+    "step_id": "296_1",
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 1,
+    "star_from": 9,
+    "star_to": 9
+  },
+  {
     "id": "297_1|equipment|297|-|-",
     "step_id": "297_1",
     "item_equipment_id": 297,
@@ -3733,6 +3760,51 @@
     "count": 2,
     "star_from": null,
     "star_to": null
+  },
+  {
+    "id": "373_0|equipment|16|-|-",
+    "step_id": "373_0",
+    "item_equipment_id": 16,
+    "item_material_key": null,
+    "count": 3,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "373_1|equipment|17|-|-",
+    "step_id": "373_1",
+    "item_equipment_id": 17,
+    "item_material_key": null,
+    "count": 3,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "373_1|material|skilled_crew|7|7",
+    "step_id": "373_1",
+    "item_equipment_id": null,
+    "item_material_key": "skilled_crew",
+    "count": 1,
+    "star_from": 7,
+    "star_to": 7
+  },
+  {
+    "id": "373_1|material|new_plane_material|8|8",
+    "step_id": "373_1",
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1,
+    "star_from": 8,
+    "star_to": 8
+  },
+  {
+    "id": "373_1|material|new_model_material|9|9",
+    "step_id": "373_1",
+    "item_equipment_id": null,
+    "item_material_key": "new_model_material",
+    "count": 1,
+    "star_from": 9,
+    "star_to": 9
   },
   {
     "id": "379_0|equipment|382|-|-",
@@ -6298,6 +6370,51 @@
     "count": 1,
     "star_from": null,
     "star_to": null
+  },
+  {
+    "id": "584_0|equipment|1|-|-",
+    "step_id": "584_0",
+    "item_equipment_id": 1,
+    "item_material_key": null,
+    "count": 3,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "584_1|equipment|229|-|-",
+    "step_id": "584_1",
+    "item_equipment_id": 229,
+    "item_material_key": null,
+    "count": 1,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "584_1|material|kaigai-skill|7|7",
+    "step_id": "584_1",
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1,
+    "star_from": 7,
+    "star_to": 7
+  },
+  {
+    "id": "584_1|material|new_gun_material|8|8",
+    "step_id": "584_1",
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1,
+    "star_from": 8,
+    "star_to": 8
+  },
+  {
+    "id": "584_1|material|new_gun_material|9|9",
+    "step_id": "584_1",
+    "item_equipment_id": null,
+    "item_material_key": "new_gun_material",
+    "count": 1,
+    "star_from": 9,
+    "star_to": 9
   },
   {
     "id": "585_0|equipment|25|-|-",

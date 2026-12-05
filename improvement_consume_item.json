@@ -297,9 +297,18 @@
     "star_to": null
   },
   {
-    "id": "121_1|equipment|3|-|-",
-    "step_id": "121_1",
+    "id": "121_1|kind1|equipment|3|-|-",
+    "step_id": "121_1|kind1",
     "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 1,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "121_1|kind2|equipment|10|-|-",
+    "step_id": "121_1|kind2",
+    "item_equipment_id": 10,
     "item_material_key": null,
     "count": 1,
     "star_from": null,
@@ -2493,13 +2502,27 @@
     "star_to": null
   },
   {
-    "id": "267_0|equipment|3|-|-",
+    "id": "267_0|equipment|3|-|-|recipe|normal|default",
     "step_id": "267_0",
     "item_equipment_id": 3,
     "item_material_key": null,
     "count": 2,
     "star_from": null,
-    "star_to": null
+    "star_to": null,
+    "recipe_group": "normal",
+    "recipe_id": "default"
+  },
+  {
+    "id": "267_0|equipment|10|-|-|recipe|normal|condition:二番艦：玉波改二限定",
+    "step_id": "267_0",
+    "item_equipment_id": 10,
+    "item_material_key": null,
+    "count": 3,
+    "star_from": null,
+    "star_to": null,
+    "recipe_group": "normal",
+    "recipe_id": "condition:二番艦：玉波改二限定",
+    "condition": "二番艦：玉波改二限定"
   },
   {
     "id": "267_1|equipment|266|-|-",
@@ -3105,6 +3128,15 @@
     "star_to": null
   },
   {
+    "id": "305_0|equipment|391|-|-",
+    "step_id": "305_0",
+    "item_equipment_id": 391,
+    "item_material_key": null,
+    "count": 1,
+    "star_from": null,
+    "star_to": null
+  },
+  {
     "id": "309_0|equipment|41|-|-",
     "step_id": "309_0",
     "item_equipment_id": 41,
@@ -3657,6 +3689,15 @@
     "id": "365_1|equipment|116|-|-",
     "step_id": "365_1",
     "item_equipment_id": 116,
+    "item_material_key": null,
+    "count": 1,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "366_0|equipment|553|-|-",
+    "step_id": "366_0",
+    "item_equipment_id": 553,
     "item_material_key": null,
     "count": 1,
     "star_from": null,
@@ -4365,6 +4406,15 @@
     "star_to": null
   },
   {
+    "id": "412_0|equipment|129|-|-",
+    "step_id": "412_0",
+    "item_equipment_id": 129,
+    "item_material_key": null,
+    "count": 6,
+    "star_from": null,
+    "star_to": null
+  },
+  {
     "id": "414_0|equipment|25|-|-",
     "step_id": "414_0",
     "item_equipment_id": 25,
@@ -4959,6 +5009,15 @@
     "star_to": null
   },
   {
+    "id": "466_0|equipment|52|-|-",
+    "step_id": "466_0",
+    "item_equipment_id": 52,
+    "item_material_key": null,
+    "count": 1,
+    "star_from": null,
+    "star_to": null
+  },
+  {
     "id": "468_0|equipment|245|-|-",
     "step_id": "468_0",
     "item_equipment_id": 245,
@@ -4973,6 +5032,15 @@
     "item_equipment_id": 246,
     "item_material_key": null,
     "count": 1,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "469_0|equipment|25|-|-",
+    "step_id": "469_0",
+    "item_equipment_id": 25,
+    "item_material_key": null,
+    "count": 9,
     "star_from": null,
     "star_to": null
   },
@@ -5551,6 +5619,24 @@
     "count": 1,
     "star_from": null,
     "star_to": null
+  },
+  {
+    "id": "519_1|material|kaigai-skill|8|8",
+    "step_id": "519_1",
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1,
+    "star_from": 8,
+    "star_to": 8
+  },
+  {
+    "id": "519_1|material|kaigai-skill|9|9",
+    "step_id": "519_1",
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1,
+    "star_from": 9,
+    "star_to": 9
   },
   {
     "id": "52_0|equipment|18|-|-",
@@ -6363,6 +6449,15 @@
     "star_to": 9
   },
   {
+    "id": "579_0|equipment|2|-|-",
+    "step_id": "579_0",
+    "item_equipment_id": 2,
+    "item_material_key": null,
+    "count": 3,
+    "star_from": null,
+    "star_to": null
+  },
+  {
     "id": "58_1|equipment|58|-|-",
     "step_id": "58_1",
     "item_equipment_id": 58,
@@ -6370,6 +6465,24 @@
     "count": 1,
     "star_from": null,
     "star_to": null
+  },
+  {
+    "id": "580_1|equipment|13|-|-",
+    "step_id": "580_1",
+    "item_equipment_id": 13,
+    "item_material_key": null,
+    "count": 2,
+    "star_from": null,
+    "star_to": null
+  },
+  {
+    "id": "580_1|material|kaigai-skill|9|9",
+    "step_id": "580_1",
+    "item_equipment_id": null,
+    "item_material_key": "kaigai-skill",
+    "count": 1,
+    "star_from": 9,
+    "star_to": 9
   },
   {
     "id": "584_0|equipment|1|-|-",

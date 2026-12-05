@@ -304,6 +304,30 @@
     "count": 3
   },
   {
+    "id": "25|238|material|kousyo-sigen",
+    "equipment_id": 25,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 3
+  },
+  {
+    "id": "25|238|material|new_plane_material",
+    "equipment_id": 25,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "25|238|equipment|102",
+    "equipment_id": 25,
+    "upgrade_id": 238,
+    "item_equipment_id": 102,
+    "item_material_key": null,
+    "count": 1
+  },
+  {
     "id": "26|79|material|skilled_crew",
     "equipment_id": 26,
     "upgrade_id": 79,
@@ -1056,6 +1080,30 @@
     "count": 6
   },
   {
+    "id": "102|238|material|kousyo-sigen",
+    "equipment_id": 102,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "kousyo-sigen",
+    "count": 3
+  },
+  {
+    "id": "102|238|material|new_plane_material",
+    "equipment_id": 102,
+    "upgrade_id": 238,
+    "item_equipment_id": null,
+    "item_material_key": "new_plane_material",
+    "count": 1
+  },
+  {
+    "id": "102|238|equipment|25",
+    "equipment_id": 102,
+    "upgrade_id": 238,
+    "item_equipment_id": 25,
+    "item_material_key": null,
+    "count": 4
+  },
+  {
     "id": "103|289|material|new_gun_material",
     "equipment_id": 103,
     "upgrade_id": 289,
@@ -1212,6 +1260,14 @@
     "equipment_id": 121,
     "upgrade_id": 122,
     "item_equipment_id": 3,
+    "item_material_key": null,
+    "count": 2
+  },
+  {
+    "id": "121|130|equipment|10",
+    "equipment_id": 121,
+    "upgrade_id": 130,
+    "item_equipment_id": 10,
     "item_material_key": null,
     "count": 2
   },

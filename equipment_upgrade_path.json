@@ -737,6 +737,16 @@
     "step_count": 2
   },
   {
+    "id": "25|238|25>238",
+    "from_equipment_id": 25,
+    "to_equipment_id": 238,
+    "equipment_path": [
+      25,
+      238
+    ],
+    "step_count": 1
+  },
+  {
     "id": "26|79|26>79",
     "from_equipment_id": 26,
     "to_equipment_id": 79,
@@ -1687,6 +1697,16 @@
     "step_count": 1
   },
   {
+    "id": "102|238|102>238",
+    "from_equipment_id": 102,
+    "to_equipment_id": 238,
+    "equipment_path": [
+      102,
+      238
+    ],
+    "step_count": 1
+  },
+  {
     "id": "103|289|103>289",
     "from_equipment_id": 103,
     "to_equipment_id": 289,
@@ -1890,6 +1910,17 @@
     "step_count": 2
   },
   {
+    "id": "120|130|120>121>130",
+    "from_equipment_id": 120,
+    "to_equipment_id": 130,
+    "equipment_path": [
+      120,
+      121,
+      130
+    ],
+    "step_count": 2
+  },
+  {
     "id": "120|533|120>121>122>533",
     "from_equipment_id": 120,
     "to_equipment_id": 533,
@@ -1908,6 +1939,16 @@
     "equipment_path": [
       121,
       122
+    ],
+    "step_count": 1
+  },
+  {
+    "id": "121|130|121>130",
+    "from_equipment_id": 121,
+    "to_equipment_id": 130,
+    "equipment_path": [
+      121,
+      130
     ],
     "step_count": 1
   },

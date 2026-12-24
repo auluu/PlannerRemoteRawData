@@ -1190,6 +1190,13 @@
     "consume_bauxite": 60
   },
   {
+    "id": 214,
+    "consume_fuel": 100,
+    "consume_ammo": 320,
+    "consume_steel": 120,
+    "consume_bauxite": 120
+  },
+  {
     "id": 215,
     "consume_fuel": 80,
     "consume_ammo": 60,

@@ -1737,6 +1737,15 @@
     "star_to": null
   },
   {
+    "id": "214_0|equipment|210|-|-",
+    "step_id": "214_0",
+    "item_equipment_id": 210,
+    "item_material_key": null,
+    "count": 2,
+    "star_from": null,
+    "star_to": null
+  },
+  {
     "id": "215_0|equipment|26|-|-",
     "step_id": "215_0",
     "item_equipment_id": 26,

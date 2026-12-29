@@ -912,6 +912,38 @@
     "note": null
   },
   {
+    "id": "15|254|c|嵐改襲|all|1100001",
+    "equipment_id": 15,
+    "secretary_id": 254,
+    "secretary_variant": "c",
+    "secretary_label": "嵐改襲",
+    "route_kind": null,
+    "sunday": true,
+    "monday": true,
+    "tuesday": false,
+    "wednesday": false,
+    "thursday": false,
+    "friday": false,
+    "saturday": true,
+    "note": null
+  },
+  {
+    "id": "15|255|c|萩風改偵|all|0111000",
+    "equipment_id": 15,
+    "secretary_id": 255,
+    "secretary_variant": "c",
+    "secretary_label": "萩風改偵",
+    "route_kind": null,
+    "sunday": false,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": false,
+    "friday": false,
+    "saturday": false,
+    "note": null
+  },
+  {
     "id": "15|474|-|玉波|all|1111111",
     "equipment_id": 15,
     "secretary_id": 474,
@@ -1648,6 +1680,22 @@
     "note": null
   },
   {
+    "id": "27|83|-|五月雨|all|1000111",
+    "equipment_id": 27,
+    "secretary_id": 83,
+    "secretary_variant": null,
+    "secretary_label": "五月雨",
+    "route_kind": null,
+    "sunday": true,
+    "monday": false,
+    "tuesday": false,
+    "wednesday": false,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
+  },
+  {
     "id": "27|222|-|照月|all|0111000",
     "equipment_id": 27,
     "secretary_id": 222,
@@ -1696,6 +1744,22 @@
     "note": null
   },
   {
+    "id": "28|255|c|萩風改偵|all|0111000",
+    "equipment_id": 28,
+    "secretary_id": 255,
+    "secretary_variant": "c",
+    "secretary_label": "萩風改偵",
+    "route_kind": null,
+    "sunday": false,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": false,
+    "friday": false,
+    "saturday": false,
+    "note": null
+  },
+  {
     "id": "28|4|-|日向|all|1100011",
     "equipment_id": 28,
     "secretary_id": 4,
@@ -1726,6 +1790,22 @@
     "friday": false,
     "saturday": false,
     "note": "改二不可"
+  },
+  {
+    "id": "28|83|-|五月雨|all|0111000",
+    "equipment_id": 28,
+    "secretary_id": 83,
+    "secretary_variant": null,
+    "secretary_label": "五月雨",
+    "route_kind": null,
+    "sunday": false,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": false,
+    "friday": false,
+    "saturday": false,
+    "note": null
   },
   {
     "id": "28|133|-|夕雲|all|0110011",
@@ -5072,6 +5152,22 @@
     "note": null
   },
   {
+    "id": "106|83|c|五月雨改補|all|1000001",
+    "equipment_id": 106,
+    "secretary_id": 83,
+    "secretary_variant": "c",
+    "secretary_label": "五月雨改補",
+    "route_kind": null,
+    "sunday": true,
+    "monday": false,
+    "tuesday": false,
+    "wednesday": false,
+    "thursday": false,
+    "friday": false,
+    "saturday": true,
+    "note": null
+  },
+  {
     "id": "106|5|-|雪風/改/改二|all|1111000",
     "equipment_id": 106,
     "secretary_id": 5,
@@ -7776,6 +7872,22 @@
     "note": null
   },
   {
+    "id": "210|127|c|伊58改哨|all|1111111",
+    "equipment_id": 210,
+    "secretary_id": 127,
+    "secretary_variant": "c",
+    "secretary_label": "伊58改哨",
+    "route_kind": null,
+    "sunday": true,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
+  },
+  {
     "id": "210|128|-|伊8|all|0011110",
     "equipment_id": 210,
     "secretary_id": 128,
@@ -7837,6 +7949,22 @@
     "thursday": false,
     "friday": true,
     "saturday": true,
+    "note": null
+  },
+  {
+    "id": "211|127|c|伊58改哨|all|0011100",
+    "equipment_id": 211,
+    "secretary_id": 127,
+    "secretary_variant": "c",
+    "secretary_label": "伊58改哨",
+    "route_kind": null,
+    "sunday": false,
+    "monday": false,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": false,
+    "saturday": false,
     "note": null
   },
   {
@@ -7904,7 +8032,7 @@
     "note": null
   },
   {
-    "id": "214|127|c|伊58改哨|all|1000001",
+    "id": "214|127|c|伊58改哨|all|1000011",
     "equipment_id": 214,
     "secretary_id": 127,
     "secretary_variant": "c",
@@ -7915,7 +8043,7 @@
     "tuesday": false,
     "wednesday": false,
     "thursday": false,
-    "friday": false,
+    "friday": true,
     "saturday": true,
     "note": null
   },
@@ -7984,7 +8112,7 @@
     "note": null
   },
   {
-    "id": "219|308|-|鈴谷航改二|all|0111100",
+    "id": "219|308|-|鈴谷航改二|all|0111000",
     "equipment_id": 219,
     "secretary_id": 308,
     "secretary_variant": null,
@@ -7994,7 +8122,7 @@
     "monday": true,
     "tuesday": true,
     "wednesday": true,
-    "thursday": true,
+    "thursday": false,
     "friday": false,
     "saturday": false,
     "note": null
@@ -9120,6 +9248,22 @@
     "note": null
   },
   {
+    "id": "266|254|c|嵐改襲|kind2|1111111",
+    "equipment_id": 266,
+    "secretary_id": 254,
+    "secretary_variant": "c",
+    "secretary_label": "嵐改襲",
+    "route_kind": "kind2",
+    "sunday": true,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
+  },
+  {
     "id": "266|289|-|満潮改二|kind1|1111111",
     "equipment_id": 266,
     "secretary_id": 289,
@@ -9141,6 +9285,38 @@
     "secretary_id": 470,
     "secretary_variant": null,
     "secretary_label": "親潮改二",
+    "route_kind": "kind2",
+    "sunday": true,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
+  },
+  {
+    "id": "266|255|c|萩風改偵|kind2|1111111",
+    "equipment_id": 266,
+    "secretary_id": 255,
+    "secretary_variant": "c",
+    "secretary_label": "萩風改偵",
+    "route_kind": "kind2",
+    "sunday": true,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
+  },
+  {
+    "id": "266|580|-|時津風改二|kind2|1111111",
+    "equipment_id": 266,
+    "secretary_id": 580,
+    "secretary_variant": null,
+    "secretary_label": "時津風改二",
     "route_kind": "kind2",
     "sunday": true,
     "monday": true,
@@ -9952,6 +10128,22 @@
     "note": "六式"
   },
   {
+    "id": "286|254|c|嵐改襲|all|0011110",
+    "equipment_id": 286,
+    "secretary_id": 254,
+    "secretary_variant": "c",
+    "secretary_label": "嵐改襲",
+    "route_kind": null,
+    "sunday": false,
+    "monday": false,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": true,
+    "saturday": false,
+    "note": null
+  },
+  {
     "id": "286|624|-|涼波改二|all|1111111",
     "equipment_id": 286,
     "secretary_id": 624,
@@ -9998,6 +10190,38 @@
     "friday": false,
     "saturday": false,
     "note": "丁不可"
+  },
+  {
+    "id": "286|255|c|萩風改偵|all|1000111",
+    "equipment_id": 286,
+    "secretary_id": 255,
+    "secretary_variant": "c",
+    "secretary_label": "萩風改偵",
+    "route_kind": null,
+    "sunday": true,
+    "monday": false,
+    "tuesday": false,
+    "wednesday": false,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
+  },
+  {
+    "id": "286|580|-|時津風改二|all|1000111",
+    "equipment_id": 286,
+    "secretary_id": 580,
+    "secretary_variant": null,
+    "secretary_label": "時津風改二",
+    "route_kind": null,
+    "sunday": true,
+    "monday": false,
+    "tuesday": false,
+    "wednesday": false,
+    "thursday": true,
+    "friday": true,
+    "saturday": true,
+    "note": null
   },
   {
     "id": "286|145|-|時雨改二|all|0111000",
@@ -10784,19 +11008,19 @@
     "note": null
   },
   {
-    "id": "313|630|-|吹雪改三護|all|1111111",
+    "id": "313|630|-|吹雪改三護|all|0111100",
     "equipment_id": 313,
     "secretary_id": 630,
     "secretary_variant": null,
     "secretary_label": "吹雪改三護",
     "route_kind": null,
-    "sunday": true,
+    "sunday": false,
     "monday": true,
     "tuesday": true,
     "wednesday": true,
     "thursday": true,
-    "friday": true,
-    "saturday": true,
+    "friday": false,
+    "saturday": false,
     "note": "六式"
   },
   {
@@ -14765,6 +14989,54 @@
     "thursday": true,
     "friday": true,
     "saturday": true,
+    "note": null
+  },
+  {
+    "id": "577|630|-|吹雪改三護|all|1000011",
+    "equipment_id": 577,
+    "secretary_id": 630,
+    "secretary_variant": null,
+    "secretary_label": "吹雪改三護",
+    "route_kind": null,
+    "sunday": true,
+    "monday": false,
+    "tuesday": false,
+    "wednesday": false,
+    "thursday": false,
+    "friday": true,
+    "saturday": true,
+    "note": "六式"
+  },
+  {
+    "id": "577|254|c|嵐改襲|all|0011100",
+    "equipment_id": 577,
+    "secretary_id": 254,
+    "secretary_variant": "c",
+    "secretary_label": "嵐改襲",
+    "route_kind": null,
+    "sunday": false,
+    "monday": false,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": true,
+    "friday": false,
+    "saturday": false,
+    "note": null
+  },
+  {
+    "id": "577|580|-|時津風改二|all|0111000",
+    "equipment_id": 577,
+    "secretary_id": 580,
+    "secretary_variant": null,
+    "secretary_label": "時津風改二",
+    "route_kind": null,
+    "sunday": false,
+    "monday": true,
+    "tuesday": true,
+    "wednesday": true,
+    "thursday": false,
+    "friday": false,
+    "saturday": false,
     "note": null
   },
   {

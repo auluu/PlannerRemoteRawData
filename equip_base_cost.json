@@ -2653,6 +2653,13 @@
     "consume_bauxite": 20
   },
   {
+    "id": 577,
+    "consume_fuel": 200,
+    "consume_ammo": 360,
+    "consume_steel": 240,
+    "consume_bauxite": 200
+  },
+  {
     "id": 579,
     "consume_fuel": 10,
     "consume_ammo": 40,

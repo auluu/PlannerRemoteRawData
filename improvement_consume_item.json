@@ -6458,6 +6458,15 @@
     "star_to": 9
   },
   {
+    "id": "577_0|equipment|15|-|-",
+    "step_id": "577_0",
+    "item_equipment_id": 15,
+    "item_material_key": null,
+    "count": 4,
+    "star_from": null,
+    "star_to": null
+  },
+  {
     "id": "579_0|equipment|2|-|-",
     "step_id": "579_0",
     "item_equipment_id": 2,
